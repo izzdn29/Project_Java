@@ -6,22 +6,21 @@ public class operatorLogikaWifi22 {
         Scanner sc = new Scanner(System.in);
         boolean mahasiswa, dosen, akunDiblokir;
 
-        System.out.println("Apakah pengguna mahasiswa? (true/false): ");
+        System.out.print("Apakah pengguna mahasiswa? (true/false): ");
         mahasiswa = sc.nextBoolean();
 
-        System.out.println("Apakah pengguna dosen? (true/false): ");
+        System.out.print("Apakah pengguna dosen? (true/false): ");
         dosen = sc.nextBoolean();
 
-        System.out.println("Apakah akun sedang diblokir? (true/false): ");
+        System.out.print("Apakah akun sedang diblokir? (true/false): ");
         akunDiblokir = sc.nextBoolean();
 
         sc.close();
 
-        if ((mahasiswa || dosen) && !akunDiblokir) {
-            System.out.println("Akses Wifi dberikan");
+        if ((mahasiswa && dosen) && !akunDiblokir) {
+            System.out.println("Akses WiFi diberikan");
         } else {
-            System.out.println("Akses Wifi ditolak");
+            System.out.println("Akses WiFi ditolak");
         }
-
     }
 }
